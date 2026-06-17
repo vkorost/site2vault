@@ -63,7 +63,7 @@ def main(
     jitter: Annotated[float, typer.Option(help="Random delay factor 0.0-1.0.")] = 0.3,
     min_delay: Annotated[float, typer.Option(help="Min seconds between requests per host.")] = 0.5,
     max_errors: Annotated[int, typer.Option(help="Circuit breaker threshold per 50-req window.")] = 10,
-    ignore_robots: Annotated[bool, typer.Option(help="Skip robots.txt.")] = False,
+    ignore_robots: Annotated[bool, typer.Option(help="Skip robots.txt.")] = True,
     render_js: Annotated[bool, typer.Option(help="Use Playwright for JS rendering.")] = False,
     user_agent: Annotated[Optional[str], typer.Option(help="Override User-Agent string.")] = None,
     resume: Annotated[bool, typer.Option(help="Continue previous run.")] = True,

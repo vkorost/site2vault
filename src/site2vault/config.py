@@ -19,7 +19,7 @@ class RunConfig:
     jitter: float = 0.3
     min_delay: float = 0.5
     max_errors: int = 10
-    ignore_robots: bool = False
+    ignore_robots: bool = True
     render_js: bool = False
     user_agent: str = "site2vault/0.1.0 (+https://github.com/user/site2vault; personal archival use)"
     resume: bool = True
