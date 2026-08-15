@@ -5,3 +5,8 @@ build/
 .pytest_cache/
 .ruff_cache/
 *.sqlite
+
+# PyInstaller output. Builds are attached to GitHub Releases, not committed —
+# the ~50 MB exe and zip bloated .git to 196 MB and exceeded GitHub's 50 MB
+# per-file warning threshold.
+dist/

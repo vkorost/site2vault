@@ -30,7 +30,7 @@ As of April 2026 there are quite a few other tools that mirror sites to Markdown
 
 ### Standalone Windows executable (no Python required)
 
-Download `site2vault-windows.zip` from the [dist](dist/) folder, extract, and add the folder to your `PATH`.
+Download `site2vault-windows.zip` from the [**Releases page**](https://github.com/vkorost/site2vault/releases/latest), extract, and add the folder to your `PATH`. A bare `site2vault.exe` is attached to the same release if you would rather drop it somewhere already on your `PATH`.
 
 ### Via pipx (isolated, recommended for end users)
 
