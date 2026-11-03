@@ -1,3 +1,5 @@
+[![site2vault — mirrors any website into a linked Obsidian vault with a machine-readable manifest for section-level agent reads](./images/site2vault-social-800x400.jpg)](https://github.com/vkorost/site2vault/releases/latest)
+
 # Site2Vault
 
 > Mirror any website into a linked Obsidian vault. Built for Claude Code and other agentic tools to read documentation offline at near-zero token cost.
